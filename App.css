@@ -1,0 +1,44 @@
+
+form{
+      width:900px;
+      margin: auto;
+      display: flex;
+      gap: 20px;
+}
+form input{
+            flex-basis: 80%;
+            height:40px;
+}
+form button{
+             flex-basis: 20%;
+}
+.outerdiv{
+     width:900px;
+     margin:auto;
+}
+.outerdiv ul{
+  margin:0px;
+  padding:0px;
+  list-style: none;
+  margin-top: 50px;;
+}
+.outerdiv ul li{
+  color:white;
+  padding:10px;
+  background-color: black;
+  text-align: left;
+  position: relative;
+  font-size:25px;
+  margin-bottom: 20px;
+}
+.outerdiv ul li span{
+  position:absolute;
+  right:20px;
+  cursor: pointer;
+}
+
+.completeTodo{
+  text-decoration:line-through;
+  color:red !important;
+  background-color: yellowgreen !important;
+}
